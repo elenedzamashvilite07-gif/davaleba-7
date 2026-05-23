@@ -1,0 +1,174 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.Main {
+	height: 730px;
+	width: 1520px;
+	background-image: url("./../images/background.jpg");
+	background-size: cover;
+	position: relative;
+}
+
+.batuti {
+	position: absolute;
+	top: 489px;
+	height: 242px;
+	width: 405px;
+	left: 1116px;
+}
+
+.foot {
+	position: absolute;
+	top: 411px;
+	left: 782px;
+	width: 279px;
+	height: 99px;
+}
+
+.wheel {
+	position: absolute;
+	top: 142px;
+	left: 673px;
+	width: 488px;
+	height: 340px;
+}
+
+.sun {
+	position: absolute;
+	top: -2px;
+	left: 416px;
+	width: 225px;
+	height: 224px;
+}
+
+.popcorn {
+	position: absolute;
+	top: 388px;
+	left: 30px;
+	width: 396px;
+	height: 347px;
+}
+
+.food {
+	position: absolute;
+	top: 220px;
+	left: 341px;
+	width: 370px;
+	height: 302px;
+}
+
+.birds {
+	position: absolute;
+	top: 20px;
+	left: 50px;
+	width: 186px;
+}
+
+.blue {
+	position: absolute;
+	top: 158px;
+	right: 366px;
+	width: 34px;
+}
+
+.yellow {
+	position: absolute;
+	top: 69px;
+	height: 39px;
+	left: 316px;
+}
+
+.red {
+	position: absolute;
+	top: 100px;
+	height: 72px;
+	right: 82px;
+}
+
+.green {
+	position: absolute;
+	top: 151px;
+	height: 102px;
+	right: 177px;
+}
+
+.seller {
+	position: absolute;
+	height: 328px;
+	top: 412px;
+	left: -81px;
+}
+
+.kid {
+	position: absolute;
+	height: 181px;
+	top: 430px;
+	right: 126px;
+}
+
+.family {
+    position: absolute;
+    top: 405px;
+    height: 154px;
+    left: 365px;
+}
+
+.family2 {
+    position: absolute;
+    top: 587px;
+    left: 465px;
+    height: 154px;
+}
+
+.friends {
+    position: absolute;
+    top: 500px;
+    right: 500px;
+    height: 188px;
+}
