@@ -73,11 +73,25 @@ table {
 
 .wheel {
 	position: absolute;
-	top: 142px;
+	top: 122px;
 	left: 673px;
 	width: 488px;
-	height: 340px;
+	height: 370px;
+	animation-name: spin;
+	animation-duration: 7s;
+	animation-timing-function: linear;
+	animation-iteration-count: infinite;
 }
+
+@keyframes spin {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+
 
 .sun {
 	position: absolute;
@@ -85,6 +99,16 @@ table {
 	left: 416px;
 	width: 225px;
 	height: 224px;
+	animation: floatsun 3s ease-in-out infinite alternate;
+}
+
+@keyframes floatsun {
+	from {
+		transform: translateY(0);
+	}
+	to {
+		transform: translateY(15px);
+	}
 }
 
 .popcorn {
@@ -93,6 +117,16 @@ table {
 	left: 30px;
 	width: 396px;
 	height: 347px;
+	animation: popcornmove 3s alternate infinite;
+}
+
+@keyframes popcornmove {
+	from {
+		transform: translateX(0px);
+	}
+	to {
+		transform: translateX(50px);
+	}
 }
 
 .food {
@@ -108,6 +142,15 @@ table {
 	top: 20px;
 	left: 50px;
 	width: 186px;
+	animation: fly 20s ease-in-out infinite;
+	animation-delay: 2s;
+}
+
+@keyframes fly {
+	from {transform: translateX(0);}
+	to {
+		transform: translateX(1200px);
+	}
 }
 
 .blue {
@@ -115,27 +158,40 @@ table {
 	top: 158px;
 	right: 366px;
 	width: 34px;
+	animation: balloon infinite 12s alternate
+}
+
+@keyframes balloon {
+	from {
+		transform: translateY(0);
+	}
+	to {
+		transform: translateY(-170px);
+	}
 }
 
 .yellow {
 	position: absolute;
-	top: 69px;
+	top: 269px;
 	height: 39px;
 	left: 316px;
+	animation: balloon infinite 12s alternate
 }
 
 .red {
 	position: absolute;
-	top: 100px;
+	top: 200px;
 	height: 72px;
 	right: 82px;
+	animation: balloon infinite 12s alternate
 }
 
 .green {
 	position: absolute;
-	top: 151px;
+	top: 251px;
 	height: 102px;
 	right: 177px;
+	animation: balloon infinite 12s alternate
 }
 
 .seller {
@@ -143,6 +199,16 @@ table {
 	height: 328px;
 	top: 412px;
 	left: -81px;
+	animation: sellermove 3s alternate infinite;
+}
+
+@keyframes sellermove {
+	from {
+		transform: translateX(0px);
+	}
+	to {
+		transform: translateX(50px);
+	}
 }
 
 .kid {
@@ -150,13 +216,23 @@ table {
 	height: 181px;
 	top: 430px;
 	right: 126px;
+	animation: kid infinite 1s alternate ease-out;
+	z-index: 100;
+}
+@keyframes kid {
+	from {
+		transform: translateY(0px);
+	}
+	to {
+		transform: translateY(-150px);
+	}
 }
 
 .family {
     position: absolute;
     top: 405px;
     height: 154px;
-    left: 365px;
+    left: 465px;
 }
 
 .family2 {
@@ -171,4 +247,60 @@ table {
     top: 500px;
     right: 500px;
     height: 188px;
+}
+
+.butterfly {
+	position: absolute;
+	height: 15px;
+	top: 391px;
+	left: 1288px;
+	animation: butterfly 4s infinite linear;
+}
+
+@keyframes butterfly {
+	from {
+		left: 1288px;
+	}
+	to {
+		left: 1088px;
+	}
+}
+
+.dog {
+	position: absolute;
+	top: 403px;
+	height: 81px;
+	left: 1321px;
+	z-index: 80;
+	animation: dogrun infinite 4s linear, dogjump 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes dogrun {
+	from {left: 1321px;}
+	to {left: 1121px}
+}
+@keyframes dogjump {
+	0% {
+		transform: translateY(0);
+	}
+	100% {
+		transform: translateY(-25px);
+	}
+}
+
+.cat {
+	position: absolute;
+	top: 480px;
+	left: 1000px;
+	height: 100px;
+	animation: cat alternate infinite 4s ease-out;
+}
+
+@keyframes cat {
+	from {
+		transform: translateY(0);
+	}
+	to {
+		transform: translateY(100px);
+	}
 }
