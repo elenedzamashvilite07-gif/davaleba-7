@@ -294,6 +294,7 @@ table {
 	left: 1000px;
 	height: 100px;
 	animation: cat alternate infinite 4s ease-out;
+	box-sizing: bo;
 }
 
 @keyframes cat {

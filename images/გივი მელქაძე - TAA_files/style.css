@@ -1,0 +1,41 @@
+/*
+Theme Name: OceanWP Child
+Theme URI: https://oceanwp.org/
+Description: OceanWP WordPress theme example child theme.
+Author: Nick
+Author URI: https://oceanwp.org/
+Template: oceanwp
+Version: 1.0
+*/
+
+/* Parent stylesheet should be loaded from functions.php not using @import */
+
+var textElements = document.querySelectorAll(".content");
+for (var i = 0; i < textElements.length; i++) {
+    if (textElements[i].innerHTML.match(/[\U+10A0-\U+10FF]/)) {
+        textElements[i].className += ".georgian";
+    }
+}
+
+@font-face {
+    font-family: 'DejaVuSans';
+    src: url("/wp-content/themes/oceanwp-child-theme-master/fonts/bpg_dejavu_sans.ttf") format("TrueType");
+	unicode-range: U+10A0–FF;
+}
+
+@font-face {
+    font-family: 'DejaVuSans';
+    font-weight: bold;
+    src: url("/wp-content/themes/oceanwp-child-theme-master/fonts/DejaVuSans-Bold.ttf") format("TrueType");
+	unicode-range: U+10A0–FF;
+}
+
+@font-face {
+font-family: 'FontAwesome';
+src:url('plugins/FontAwesome/fonts/fontawesome-webfont.ttf') format('truetype'); 
+src: url('plugins/FontAwesome/fonts/fontawesome-webfont.eot') format('embedded-opentype'),
+url('plugins/FontAwesome/fonts/fontawesome-webfont.woff') format('woff'),
+url('plugins/FontAwesome/fonts/fontawesome-webfont.woff2') format('woff2'),
+url('plugins/FontAwesome/fonts/FontAwesome.otf')format('opentype'),
+url('plugins/FontAwesome/fonts/fontawesome-webfont.svg') format('svg');
+}
